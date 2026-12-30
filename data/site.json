@@ -1113,6 +1113,21 @@
    "image": "https://unreal.shop/assets/winter27/r213/winter.webp"
   },
   {
+   "id": "vigil-mac",
+   "name": "Vigil",
+   "url": "https://appsbymo.app/vigil/",
+   "section": "new-year",
+   "category": "desktop",
+   "discount": "40% off, $5.99 instead of $9.99",
+   "code": "NEWYEAR40",
+   "starts": "2027-01-01",
+   "ends": "2027-01-07",
+   "description": "Keeps a MacBook awake with the lid closed while a coding agent, build or export runs, then lets it sleep",
+   "added": "2026-12-31",
+   "image": "https://appsbymo.app/assets/og/vigil.jpg",
+   "logo": "https://appsbymo.app/assets/icons/vigil%402x.png"
+  },
+  {
    "id": "wpdeveloper",
    "name": "WPDeveloper",
    "url": "https://wpdeveloper.com/bfcm2026",

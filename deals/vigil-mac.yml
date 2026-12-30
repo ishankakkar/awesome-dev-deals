@@ -7,6 +7,9 @@ code: NEWYEAR40
 starts: 2027-01-01
 ends: 2027-01-07
 description: Keeps a MacBook awake with the lid closed while a coding agent, build or export runs, then lets it sleep
-image:
+image: https://appsbymo.app/assets/og/vigil.jpg
 logo: https://appsbymo.app/assets/icons/vigil%402x.png
-relation: I built it
+relation: I built it or work on it
+added: 2026-12-31
+submitter: AppsByMo
+source: #40
