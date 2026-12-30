@@ -9,7 +9,7 @@ New Year 2027 deals on AI and developer tools.
 <!-- header:end -->
 
 <!-- stats:start -->
-Last updated 30 Dec 2026
+Last updated 31 Dec 2026
 <!-- stats:end -->
 
 **[Add your deal](https://github.com/meSingh/awesome-dev-deals/new/main/deals?filename=your-product.yml&value=%23%20Add%20your%20deal.%20It%20is%20free.%0A%23%0A%23%201.%20Rename%20this%20file%20to%20your%20product%2C%20for%20example%20acme-cli.yml%0A%23%20%20%20%20%28lowercase%20letters%2C%20digits%20and%20dashes%29.%0A%23%202.%20Fill%20in%20the%20lines%20below.%20Leave%20code%2C%20image%20and%20logo%20empty%20if%20you%20have%20none.%0A%23%203.%20Click%20%22Commit%20changes%22%2C%20then%20%22Create%20pull%20request%22.%20That%20is%20all.%0A%23%0A%23%20section%20is%20one%20of%3A%20christmas%20%7C%20new-year%20%7C%20general%0A%23%20%20%20%28general%20is%20for%20an%20offer%20that%20is%20not%20tied%20to%20a%20holiday%29%0A%23%20discount%20is%2060%20characters%20or%20fewer%2C%20for%20example%3A%2040%25%20off%20annual%20plans%0A%23%20category%20is%20one%20of%3A%20AI%20tools%20%7C%20AI%20video%2C%20image%20and%20voice%20%7C%20Developer%20tools%20%7C%20Hosting%20and%20cloud%20%7C%20Databases%20and%20backend%20%7C%20Email%20%7C%20Design%20and%20UI%20%7C%20Starter%20kits%20%7C%20SEO%20and%20marketing%20%7C%20Courses%20and%20books%20%7C%20Productivity%20%7C%20Mac%20and%20desktop%20apps%20%7C%20Security%20%7C%20Other%0A%23%20relation%20is%20one%20of%3A%20I%20built%20it%20%7C%20I%20use%20it%20%7C%20No%20relation%0A%23%20dates%20look%20like%202026-12-20.%20Leave%20ends%20empty%20if%20the%20deal%20has%20no%20end%20date.%0A%0Aname%3A%0Aurl%3A%0Asection%3A%0Acategory%3A%0Adiscount%3A%0Acode%3A%0Astarts%3A%0Aends%3A%0Adescription%3A%0Aimage%3A%0Alogo%3A%0Arelation%3A%0A)** · **[Star the list](https://github.com/meSingh/awesome-dev-deals)** · **[Browse on dev.express](https://dev.express/deals/?utm_source=github&utm_medium=referral&utm_campaign=dev-deals)**
@@ -56,12 +56,12 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Hosting and cloud](#hosting-and-cloud) (2)
   - [SEO and marketing](#seo-and-marketing) (3)
   - [Productivity](#productivity) (3)
-  - [Mac and desktop apps](#mac-and-desktop-apps) (5)
+  - [Mac and desktop apps](#mac-and-desktop-apps) (7)
   - [Other](#other) (1)
 - [Deals all year](#deals-all-year)
   - [AI tools](#ai-tools-1) (5)
   - [AI video, image and voice](#ai-video-image-and-voice-1) (8)
-  - [Developer tools](#developer-tools-1) (7)
+  - [Developer tools](#developer-tools-1) (6)
   - [Hosting and cloud](#hosting-and-cloud-1) (3)
   - [Email](#email) (6)
   - [Design and UI](#design-and-ui) (5)
@@ -124,11 +124,13 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
+| [Atelier](https://appsbymo.app/atelier/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | A Mac studio your AI coding sessions work in, with every app's tasks, releases, feedback and memory | **40% off, $11.99 instead of $19.99** with code `NEWYEAR40` | Starts&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://appsbymo.app/atelier/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [Glowbridge](https://glowbridge.app/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Remote desktop for your own Macs and PCs. Free on the same network; Premium reaches them from anywhere | **15% off the first year of Premium, $21.24 instead of $24.99** with code `NEWYEAR2027` | 28&nbsp;Dec&nbsp;to&nbsp;15&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://glowbridge.app/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [Linger](https://withlinger.com/new-year/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Local-first native Mac app for collecting design references, color palettes, visual recall, and spatial moodboards with zero desktop telemetry | **20% off Lifetime ($63) & Personal ($31), no code needed** | 16&nbsp;Dec&nbsp;to&nbsp;15&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://withlinger.com/new-year/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [MacCleaner Pro](https://nektony.com/mac-cleaner-pro/buy?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | A bundle of six Mac utilities that removes junk files and duplicates, uninstalls apps with their leftovers and shows what takes up disk space | **25% off the yearly plan for 1 Mac ($29.95)** | 23&nbsp;Dec&nbsp;to&nbsp;4&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://nektony.com/mac-cleaner-pro/buy?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [MDash](https://apps.apple.com/app/apple-store/id6792581826?pt=129192922&ct=devexpress&mt=8&utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Turn Markdown into clean, print-ready PDFs, with no LaTeX and no setup | **50% off the one-time unlock, no code needed** | 21&nbsp;Dec&nbsp;to&nbsp;10&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://apps.apple.com/app/apple-store/id6792581826?pt=129192922&ct=devexpress&mt=8&utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [OneShot](https://hioneshot.app/en?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | A native Mac app for screenshots, screen recording, photo and video editing, and media management, with AI assistant integration via MCP | **50% off Pro Lifetime** | 22&nbsp;Dec&nbsp;to&nbsp;4&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://hioneshot.app/en?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
+| [Scry](https://appsbymo.app/scry/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Captures, annotates and files screenshots, records the screen, and makes the text in every image searchable | **40% off, $14.40 instead of $24** with code `NEWYEAR40` | Starts&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://appsbymo.app/scry/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 
 ### Other
 
@@ -168,7 +170,6 @@ If the list helps you, a star and a share help other developers find it. Your li
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
 | [APXY](https://apxy.dev/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Local HTTP/HTTPS debugging proxy with a CLI and MCP server so coding agents can check the real requests their code sends. macOS and Linux | **30% off APXY Pro, $99 to $69.30 one-time** with code `APXY2026` |  | [Get&nbsp;the&nbsp;deal](https://apxy.dev/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
-| [DevUtils](https://devutils.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Offline all-in-one developer toolbox for macOS with 47+ native tools such as a JSON formatter, JWT debugger, Base64 and regex tester | **60% off all plans** with code `BLACKFRIDAY2026` | 2&nbsp;Nov&nbsp;to&nbsp;30&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://devutils.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [GitKraken](https://www.gitkraken.com/pricing) | Git GUI client plus GitLens for IDEs and related Git tooling | **60% off Pro** |  | [Get&nbsp;the&nbsp;deal](https://www.gitkraken.com/pricing) |
 | [HOL Guard](https://hol.org/guard?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A firewall for any AI agent that checks agent tool calls before they run | **30% off** with code `PROTECT-YOUR-AGENT` |  | [Get&nbsp;the&nbsp;deal](https://hol.org/guard?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [JetBrains for Startups](https://www.jetbrains.com/startups/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | IntelliJ IDEA, PyCharm, WebStorm and the rest of the IDEs and team tools, for startups founded in the last five years | **50% off all JetBrains tools for up to five years** |  | [Get&nbsp;the&nbsp;deal](https://www.jetbrains.com/startups/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
@@ -294,6 +295,7 @@ These offers have ended.
 
 | Product | What it is | Deal | Ended |
 |---|---|---|---|
+| [DevUtils](https://devutils.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Offline all-in-one developer toolbox for macOS with 47+ native tools such as a JSON formatter, JWT debugger, Base64 and regex tester | 60% off all plans | 30&nbsp;Dec |
 | [Whizi](https://whizi.io/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | One AI app with GPT, Claude, Gemini, Grok and 280+ other models, plus image and video generation, file chat and research, on web, iOS and Android | 30% off the first year of yearly plans | 24&nbsp;Dec |
 | [Ofox DeepSeek API Weekend Pass](https://ofox.ai/promo/deepseek-weekend?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Ofox provides API access to DeepSeek V4.1 Flash 1214. The offer runs Dec 19-20 (UTC+8), at 25% of official peak rates | 50% off DeepSeek official weekend rates | 20&nbsp;Dec |
 | [MailerLite](https://www.mailerlite.com/black-friday-deal?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Email marketing platform with automation, landing pages and an API | 26% off an annual plan | 18&nbsp;Dec |

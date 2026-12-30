@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "season": {
   "id": "new-year",
   "title": "New Year deals",
@@ -122,6 +122,21 @@
    "ends": "",
    "description": "Training in Go, Rust, Kubernetes and AI systems engineering, self-paced and live",
    "added": "2026-11-26"
+  },
+  {
+   "id": "atelier-mac",
+   "name": "Atelier",
+   "url": "https://appsbymo.app/atelier/",
+   "section": "new-year",
+   "category": "desktop",
+   "discount": "40% off, $11.99 instead of $19.99",
+   "code": "NEWYEAR40",
+   "starts": "2027-01-01",
+   "ends": "2027-01-07",
+   "description": "A Mac studio your AI coding sessions work in, with every app's tasks, releases, feedback and memory",
+   "added": "2026-12-31",
+   "image": "https://appsbymo.app/assets/og/atelier.jpg",
+   "logo": "https://appsbymo.app/assets/icons/atelier%402x.png"
   },
   {
    "id": "atlas-cloud",
@@ -258,21 +273,6 @@
    "ends": "",
    "description": "Deployment service that builds and ships code from Git repositories to your servers",
    "added": "2026-11-26"
-  },
-  {
-   "id": "devutils",
-   "name": "DevUtils",
-   "url": "https://devutils.com/pricing/",
-   "section": "general",
-   "category": "dev",
-   "discount": "60% off all plans",
-   "code": "BLACKFRIDAY2026",
-   "starts": "2026-11-02",
-   "ends": "2026-12-30",
-   "description": "Offline all-in-one developer toolbox for macOS with 47+ native tools such as a JSON formatter, JWT debugger, Base64 and regex tester",
-   "added": "2026-11-27",
-   "image": "https://devutils.com/social-poster.png",
-   "logo": "https://devutils.com/apple.png"
   },
   {
    "id": "fliki",
@@ -919,6 +919,21 @@
    "logo": "https://screen.studio/landing/brand/apple-touch-icon.png"
   },
   {
+   "id": "scry-mac",
+   "name": "Scry",
+   "url": "https://appsbymo.app/scry/",
+   "section": "new-year",
+   "category": "desktop",
+   "discount": "40% off, $14.40 instead of $24",
+   "code": "NEWYEAR40",
+   "starts": "2027-01-01",
+   "ends": "2027-01-07",
+   "description": "Captures, annotates and files screenshots, records the screen, and makes the text in every image searchable",
+   "added": "2026-12-31",
+   "image": "https://appsbymo.app/assets/og/scry.jpg",
+   "logo": "https://appsbymo.app/assets/icons/scry%402x.png"
+  },
+  {
    "id": "securing-laravel",
    "name": "Securing Laravel",
    "url": "https://securinglaravel.com/black-friday",
@@ -1427,6 +1442,22 @@
    "image": "https://www.trulyinbox.com/og.png",
    "logo": "https://www.trulyinbox.com/apple-touch-icon.png",
    "ended": "2026-12-25"
+  },
+  {
+   "id": "devutils",
+   "name": "DevUtils",
+   "url": "https://devutils.com/pricing/",
+   "section": "general",
+   "category": "dev",
+   "discount": "60% off all plans",
+   "code": "BLACKFRIDAY2026",
+   "starts": "2026-11-02",
+   "ends": "2026-12-30",
+   "description": "Offline all-in-one developer toolbox for macOS with 47+ native tools such as a JSON formatter, JWT debugger, Base64 and regex tester",
+   "added": "2026-11-27",
+   "image": "https://devutils.com/social-poster.png",
+   "logo": "https://devutils.com/apple.png",
+   "ended": "2026-12-30"
   },
   {
    "id": "whizi",

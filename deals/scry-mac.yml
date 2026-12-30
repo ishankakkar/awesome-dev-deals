@@ -7,6 +7,9 @@ code: NEWYEAR40
 starts: 2027-01-01
 ends: 2027-01-07
 description: Captures, annotates and files screenshots, records the screen, and makes the text in every image searchable
-image:
+image: https://appsbymo.app/assets/og/scry.jpg
 logo: https://appsbymo.app/assets/icons/scry%402x.png
-relation: I built it
+relation: I built it or work on it
+added: 2026-12-31
+submitter: AppsByMo
+source: #41

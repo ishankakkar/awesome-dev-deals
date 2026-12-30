@@ -7,6 +7,9 @@ code: NEWYEAR40
 starts: 2027-01-01
 ends: 2027-01-07
 description: A Mac studio your AI coding sessions work in, with every app's tasks, releases, feedback and memory
-image:
+image: https://appsbymo.app/assets/og/atelier.jpg
 logo: https://appsbymo.app/assets/icons/atelier%402x.png
-relation: I built it
+relation: I built it or work on it
+added: 2026-12-31
+submitter: AppsByMo
+source: #39
