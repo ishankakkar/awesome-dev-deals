@@ -69,7 +69,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [SEO and marketing](#seo-and-marketing-1) (3)
   - [Courses and books](#courses-and-books) (5)
   - [Productivity](#productivity-1) (4)
-  - [Mac and desktop apps](#mac-and-desktop-apps-1) (6)
+  - [Mac and desktop apps](#mac-and-desktop-apps-1) (7)
   - [Security](#security) (2)
 - [Deals you missed](#deals-you-missed): these have ended
 <!-- toc:end -->
@@ -247,6 +247,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
+| [Card Lifeboat](https://cardlifeboat.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Recovers deleted photos from a memory card. Free to scan, preview and save 10 files; paid once | **only $9.99 until January 31, then $29** | 30&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://cardlifeboat.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [iStat Menus](https://bjango.com/mac/istatmenus/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A Mac system monitor that puts CPU, GPU, memory, disk, network, sensor and battery stats in the menu bar | **50% off iStat Menus and Pinwheel** |  | [Get&nbsp;the&nbsp;deal](https://bjango.com/mac/istatmenus/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Once Upon Your Mac bundle](https://unclutterapp.com/bundle/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A Black Friday bundle of 12 indie Mac apps, including Unclutter, Moom, DaisyDisk, BetterZip, TextSniper and Default Folder X | **75% off 12 Mac apps as a bundle, $59.99** |  | [Get&nbsp;the&nbsp;deal](https://unclutterapp.com/bundle/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Parallels Desktop](https://www.parallels.com/products/desktop/buy/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Software that runs Windows, Linux and other operating systems in virtual machines on a Mac | **Up to 50% off Parallels Desktop licenses** |  | [Get&nbsp;the&nbsp;deal](https://www.parallels.com/products/desktop/buy/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
