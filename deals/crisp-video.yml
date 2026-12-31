@@ -7,6 +7,9 @@ code:
 starts: 2026-12-30
 ends: 2027-01-31
 description: Restores and upscales old video offline on your own Mac or Windows PC. Free to try; Pro is paid once
-image:
+image: https://crispvideo.app/og.png?v=6d9bb0e7
 logo: https://crispvideo.app/apple-touch-icon.png
-relation: I built it
+relation: I built it or work on it
+added: 2026-12-31
+submitter: mattkerr09
+source: #43

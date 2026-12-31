@@ -60,7 +60,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Other](#other) (1)
 - [Deals all year](#deals-all-year)
   - [AI tools](#ai-tools-1) (5)
-  - [AI video, image and voice](#ai-video-image-and-voice-1) (8)
+  - [AI video, image and voice](#ai-video-image-and-voice-1) (9)
   - [Developer tools](#developer-tools-1) (6)
   - [Hosting and cloud](#hosting-and-cloud-1) (3)
   - [Email](#email) (6)
@@ -158,6 +158,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
 | [AVE AI Video Editor](https://www.aivideoeditor.app/pro/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | A Mac video editor for recording screen demos, cutting them by editing the transcript and adding captions with AI help | **30% off AVE Pro Lifetime** |  | [Get&nbsp;the&nbsp;deal](https://www.aivideoeditor.app/pro/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
+| [Crisp Video](https://crispvideo.app/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | Restores and upscales old video offline on your own Mac or Windows PC. Free to try; Pro is paid once | **only $9.99 until January 31, then $29.99** | 30&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://crispvideo.app/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [Fliki](https://fliki.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | An online tool that turns scripts, articles and slides into videos with AI voiceovers in many languages | **50% off annual Standard and Premium plans** with code `FLIKIBFCM50` |  | [Get&nbsp;the&nbsp;deal](https://fliki.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [getimg.ai](https://getimg.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI image and video generator with an API for developers | **40% off your first payment** |  | [Get&nbsp;the&nbsp;deal](https://getimg.ai/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |
 | [InVideo](https://invideo.io/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) | AI video generator that creates videos from text prompts using several video models | **Up to 60% off** |  | [Get&nbsp;the&nbsp;deal](https://invideo.io/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=dev-deals) |

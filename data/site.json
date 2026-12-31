@@ -234,6 +234,21 @@
    "image": "https://www.cloudflare.com/preview.png"
   },
   {
+   "id": "crisp-video",
+   "name": "Crisp Video",
+   "url": "https://crispvideo.app/pricing/",
+   "section": "general",
+   "category": "media",
+   "discount": "only $9.99 until January 31, then $29.99",
+   "code": "",
+   "starts": "2026-12-30",
+   "ends": "2027-01-31",
+   "description": "Restores and upscales old video offline on your own Mac or Windows PC. Free to try; Pro is paid once",
+   "added": "2026-12-31",
+   "image": "https://crispvideo.app/og.png?v=6d9bb0e7",
+   "logo": "https://crispvideo.app/apple-touch-icon.png"
+  },
+  {
    "id": "dashlane",
    "name": "Dashlane",
    "url": "https://www.dashlane.com/pricing-personal",
