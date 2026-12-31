@@ -1018,6 +1018,21 @@
    "added": "2026-11-26"
   },
   {
+   "id": "slashtype",
+   "name": "Slashtype",
+   "url": "https://slashtype.co/deal/newyear",
+   "section": "new-year",
+   "category": "desktop",
+   "discount": "51% off for life ($19 once instead of $39)",
+   "code": "NEWYEAR27",
+   "starts": "2026-12-29",
+   "ends": "2027-01-31",
+   "description": "A text expander for Mac and Windows: a short keyword typed in any app becomes the full command, code block or reply",
+   "added": "2026-12-31",
+   "image": "https://slashtype.co/og/page.png?c=WyJOZXcgWWVhciBkZWFsOiBTbGFzaHR5cGUgZm9yIGxpZmUsICQxOSBvbmNlIiwiNTElIG9mZiB3aXRoIHRoZSBjb2RlIE5FV1lFQVIyNywgdGhyb3VnaCBKYW51YXJ5IDMxLCAyMDI3LiJd.333560413b2aa64f5bdbe06f",
+   "logo": "https://slashtype.co/brand/app-icon-512.png"
+  },
+  {
    "id": "standard-notes",
    "name": "Standard Notes",
    "url": "https://standardnotes.com/plans",

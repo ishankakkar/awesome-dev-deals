@@ -56,7 +56,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Hosting and cloud](#hosting-and-cloud) (2)
   - [SEO and marketing](#seo-and-marketing) (3)
   - [Productivity](#productivity) (3)
-  - [Mac and desktop apps](#mac-and-desktop-apps) (8)
+  - [Mac and desktop apps](#mac-and-desktop-apps) (9)
   - [Other](#other) (1)
 - [Deals all year](#deals-all-year)
   - [AI tools](#ai-tools-1) (5)
@@ -131,6 +131,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 | [MDash](https://apps.apple.com/app/apple-store/id6792581826?pt=129192922&ct=devexpress&mt=8&utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Turn Markdown into clean, print-ready PDFs, with no LaTeX and no setup | **50% off the one-time unlock, no code needed** | 21&nbsp;Dec&nbsp;to&nbsp;10&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://apps.apple.com/app/apple-store/id6792581826?pt=129192922&ct=devexpress&mt=8&utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [OneShot](https://hioneshot.app/en?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | A native Mac app for screenshots, screen recording, photo and video editing, and media management, with AI assistant integration via MCP | **50% off Pro Lifetime** | 22&nbsp;Dec&nbsp;to&nbsp;4&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://hioneshot.app/en?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [Scry](https://appsbymo.app/scry/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Captures, annotates and files screenshots, records the screen, and makes the text in every image searchable | **40% off, $14.40 instead of $24** with code `NEWYEAR40` | Starts&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://appsbymo.app/scry/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
+| [Slashtype](https://slashtype.co/deal/newyear?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | A text expander for Mac and Windows: a short keyword typed in any app becomes the full command, code block or reply | **51% off for life ($19 once instead of $39)** with code `NEWYEAR27` | 29&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://slashtype.co/deal/newyear?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [Vigil](https://appsbymo.app/vigil/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Keeps a MacBook awake with the lid closed while a coding agent, build or export runs, then lets it sleep | **40% off, $5.99 instead of $9.99** with code `NEWYEAR40` | Starts&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://appsbymo.app/vigil/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 
 ### Other
